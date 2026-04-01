@@ -1,0 +1,8 @@
+browser=chrome
+base.url=https://share.navisavitravel.com
+
+# Login credentials
+valid.email=your_valid_email@example.com
+valid.password=your_valid_password
+invalid.email=invalid@example.com
+invalid.password=wrongpassword
